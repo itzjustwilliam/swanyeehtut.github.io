@@ -14,7 +14,7 @@ I'm a graphic designer and a Digital Technology for Business Innovation student 
 
 ## How it was made
 
-The designs are my own work, made in Canva. I planned the site's content and direction, and built it with the help of AI tools. This version is plain HTML, CSS and JavaScript, with no framework.
+The designs are my own work, made in Canva. I planned the site's content and direction. This version is plain HTML, CSS and JavaScript, with no framework.
 
 ## Contact
 

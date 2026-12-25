@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Swan Yee Htut (William) | Graphic designer</title>
+<meta name="description" content="Portfolio of Swan Yee Htut (William), a graphic designer in Chiang Rai, Thailand: social media, promotional campaigns, branding and print.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Anton;src:url(fonts/anton.woff2);font-display:swap}
+@font-face{font-family:"League Spartan";src:url(fonts/spartan.woff2);font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--bg:#12182b;--up:#1d2643;--ink:#f5f0e4;--soft:#b3bcdb;--line:#323d63;--hi:#a3b1ee}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 "League Spartan",Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}img{max-width:100%;display:block}
+h1,h2{font:400 clamp(44px,8vw,76px)/1.05 Anton,Impact,sans-serif;letter-spacing:.005em}
+h3{font-size:clamp(21px,3vw,26px);line-height:1.2;font-weight:600}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+.in{width:min(960px,100%);margin:auto;padding-inline:clamp(18px,5vw,40px)}
+.page{padding-block:clamp(104px,15vw,150px) 110px;min-height:100vh}
+.page>.in>p.sub{color:var(--soft);margin-top:12px;max-width:56ch}
+[hidden]{display:none!important}
+[data-view]{animation:in .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes in{from{opacity:.01;transform:translateY(18px)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:3px 20px 0;border-radius:10px;border:1.5px solid var(--hi);color:var(--hi);font-weight:600;text-decoration:none;transition:background .2s,color .2s}
+.btn:hover,.btn.full{background:var(--hi);color:var(--bg)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:fixed;inset:0 0 auto;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header>div{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px;padding-inline:clamp(18px,4vw,40px)}
+.logo{font:400 24px/1 Anton,Impact,sans-serif;text-decoration:none}
+nav{display:flex;gap:clamp(14px,3vw,34px)}
+nav a{text-decoration:none;color:var(--soft);display:flex;align-items:center;min-height:44px;transition:color .2s}
+nav a:hover,nav a[aria-current]{color:var(--ink)}nav a[aria-current]{box-shadow:inset 0 -2px var(--hi)}
+nav svg{display:none;width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+@media(max-width:760px){header>div{height:60px}
+nav{position:fixed;inset:auto 0 0;gap:0;background:var(--up);border-top:1px solid var(--line)}
+nav a{flex:1;flex-direction:column;justify-content:center;gap:5px;height:68px;font-size:13px;line-height:1}
+nav a[aria-current]{box-shadow:inset 0 3px var(--hi);font-weight:600}nav svg{display:block}}
+</style>
+<header><div>
+<a class="logo" href="#about">William</a>
+<a class="btn" href="#contact" style="order:3">Get in touch</a>
+<nav aria-label="Main">
+<a href="#about"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/></svg>About</a>
+<a href="#projects"><svg viewBox="0 0 24 24"><path d="M3 3h8v11H3zM15 3h6v6h-6zM15 13h6v8h-6zM3 18h8v3H3z"/></svg>Projects</a>
+<a href="#experience"><svg viewBox="0 0 24 24"><path d="M3 8h18v12H3zM9 8V4h6v4M3 13h18"/></svg>Experience</a>
+<a href="#skills"><svg viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19zM13 7l4 4"/></svg>Skills</a>
+<a href="#contact"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Contact</a>
+</nav></div></header>
+
+<main>
+<section data-view="about" aria-label="About">
+<style>
+.hero{min-height:min(100vh,820px);display:grid;align-content:center;justify-items:center;text-align:center;padding:92px 18px 40px}
+.face{width:clamp(150px,22vw,196px);aspect-ratio:1;border-radius:50%;background:var(--ink);overflow:hidden;position:relative;box-shadow:0 0 0 5px var(--bg),0 0 0 7px var(--hi)}
+.face img{width:100%;height:100%;object-fit:cover}
+.hero h1{font-size:clamp(50px,11vw,112px);margin-top:28px}
+.role{color:var(--hi);font-size:clamp(20px,3vw,25px);font-weight:500;margin-top:10px}
+.hero .say{color:var(--soft);max-width:52ch;margin-top:16px}
+.go{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+.reel{display:flex;align-items:flex-start;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;padding:6px clamp(18px,5vw,40px) 18px;scrollbar-width:none}
+.reel .tile{flex:0 0 172px;scroll-snap-align:center}
+.lab{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:18px}
+.lab a{color:var(--hi)}
+.me{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,5vw,60px);align-items:center;padding-block:clamp(56px,9vw,100px) 120px}
+.me p{color:var(--soft);margin-top:16px}
+.me figure{margin:0;border-radius:18px;overflow:hidden}.me img{margin:auto;height:auto}
+.me h2{font-size:clamp(38px,6vw,56px)}
+@media(max-width:640px){.me{grid-template-columns:1fr}.hero{min-height:0;padding-top:96px}}
+</style>
+<div class="hero">
+<div class="face"><img src="img/profile.jpg" alt="Portrait of Swan Yee Htut (William)" width="720" height="720"></div>
+<h1>Swan Yee Htut</h1>
+<p class="role">William, Graphic Designer</p>
+<p class="say">Social media posts, promotional campaigns, branding and print for clinics, schools and student communities.</p>
+<div class="go"><a class="btn full" href="#projects">See my projects</a><a class="btn" href="#experience">Experience</a></div>
+</div>
+<div style="max-width:1240px;margin:auto"><div class="in lab" style="width:100%;max-width:none"><h3>Selected designs</h3><a href="#projects">View all</a></div>
+<div class="reel" id="pick" tabindex="0" aria-label="Selected designs"></div></div>
+<div class="in me"><div><h2>About me</h2>
+<p>I'm currently studying Digital Technology for Business Innovation at Mae Fah Luang University while working as a Graphic Designer. I have experience creating social media posts, promotional campaigns, branding materials, and print designs for different businesses and organizations.</p>
+<p>I enjoy working with colors, typography, and layouts to create visuals that are both creative and easy to understand. Working with different brands has helped me adapt to different styles and audiences while focusing on clean designs, attention to detail, and clear communication.</p></div>
+<figure><img src="img/about.jpg" alt="William presenting a lessons-learned session to classmates" width="1109" height="899"></figure></div>
+</section>
+
+<section data-view="projects" class="page" aria-label="Projects" hidden>
+<style>
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px;margin:26px -4px 0;scrollbar-width:none}
+.chips button{flex:none;min-height:44px;padding:3px 16px 0;border-radius:10px;border:1px solid var(--line);color:var(--soft)}
+.chips [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.bar{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-top:14px;color:var(--soft)}
+.bar label{display:flex;align-items:center;gap:8px}
+select{font:inherit;font-size:16px;max-width:190px;min-height:44px;padding:4px 10px 0;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px 14px;margin-top:22px;align-items:start}
+.tile{display:block;padding:0;text-align:start}.pick .tile{width:100%}
+.tile span{display:grid;place-items:center;aspect-ratio:4/5;background:var(--up);border-radius:14px;padding:10px;position:relative}
+.tile img{max-height:100%;width:auto;height:auto;border-radius:4%;transition:transform .25s}
+.tile:hover img{transform:scale(1.035)}
+.tile i{position:absolute;right:8px;bottom:8px;background:var(--bg);font:500 13px/1 "League Spartan",sans-serif;padding:7px 9px 4px;border-radius:7px}
+.tile b{display:block;margin-top:10px;line-height:1.2;font-weight:600}.tile small{font-size:15px;color:var(--soft)}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{display:grid;grid-template-columns:1fr 24px;gap:16px;align-items:center;padding-block:22px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary small{display:block;font-size:16px;color:var(--soft)}
+summary::after{content:"";width:20px;height:20px;background:linear-gradient(var(--hi) 0 0) center/100% 2px no-repeat,linear-gradient(var(--hi) 0 0) center/2px 100% no-repeat;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}summary:hover h3{color:var(--hi)}
+.body{padding:0 40px 26px 0;color:var(--soft);animation:in .3s}
+.body li{padding-left:18px;position:relative;margin-bottom:8px}.body li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;background:var(--hi);transform:rotate(45deg)}
+.body .btn{margin-top:10px}
+.rows{margin-top:32px}.next{margin-top:64px;font-size:clamp(32px,5vw,46px)}
+</style>
+<div class="in"><h2>Projects</h2><p class="sub">Tap a design to open it.</p>
+<div class="chips" id="chips" role="group" aria-label="Type of design"></div>
+<div class="bar"><span id="count" aria-live="polite"></span><label>Client <select id="client"></select></label></div>
+<div class="pick" id="grid"></div>
+<h2 class="next">Beyond the design</h2><div class="rows" id="cases"></div></div>
+</section>
+
+<section data-view="experience" class="page" aria-label="Experience" hidden>
+<div class="in"><h2>Experience</h2><p class="sub">Tap a role to see what I did there.</p><div class="rows" id="jobs"></div>
+<h2 class="next">Volunteering</h2><div class="rows" id="vol"></div></div>
+</section>
+
+<section data-view="skills" class="page" aria-label="Skills and education" hidden>
+<div class="in"><h2>Skills</h2><div class="rows" id="skl"></div>
+<h2 class="next">Education</h2><div class="rows" id="edu"></div></div>
+</section>
+
+<section data-view="contact" class="page" aria-label="Contact" hidden>
+<style>
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;padding-block:16px;min-height:78px;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row a{font-size:20px;font-weight:600;overflow-wrap:anywhere}.row span{color:var(--soft)}
+.row button{min-height:44px;padding:3px 14px 0;border-radius:10px;border:1px solid var(--line);color:var(--soft)}
+</style>
+<div class="in"><h2>Let’s work together</h2><p class="sub">Based in Chiang Rai, Thailand.</p><div class="rows">
+<div class="row"><a href="mailto:swanyee499@gmail.com">swanyee499@gmail.com</a><button data-copy="swanyee499@gmail.com">Copy email</button></div>
+<div class="row"><a href="tel:+66640829283">+66 640829283</a><button data-copy="+66640829283">Copy number</button></div>
+<div class="row"><a href="https://www.linkedin.com/in/swan-yee-htut-william-651607323/">LinkedIn</a><span>Swan Yee Htut (William)</span></div>
+<div class="row"><a href="https://www.instagram.com/hereitz_william">Instagram</a><span>@hereitz_william</span></div>
+<div class="row"><a href="https://www.facebook.com/swan.yee.92351">Facebook</a><span>swan.yee.92351</span></div>
+</div></div>
+</section>
+</main>
+
+<style>
+dialog{border:0;padding:0;width:100%;height:100%;max-width:none;max-height:none;background:var(--bg);color:var(--ink)}
+dialog[open]{display:grid;grid-template-rows:auto 1fr auto}
+.top,.bot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px clamp(12px,4vw,32px)}
+dialog button{min-width:48px;min-height:48px;padding:3px 16px 0;border-radius:12px;background:var(--up);font-weight:700}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:3px;align-items:center;scrollbar-width:none}
+.slides img{flex:none;scroll-snap-align:center;height:min(62vh,720px);max-width:88vw;width:auto;object-fit:contain;border-radius:2%}
+.slides img:first-child{margin-left:auto;padding-left:0}.slides img:last-child{margin-right:auto}
+.bot{align-items:end}.bot h3{font-size:24px}
+</style>
+<dialog id="dlg" aria-labelledby="dt">
+<div class="top"><span id="dn"></span><button id="dx">Close</button></div>
+<div class="slides" id="ds" tabindex="0"></div>
+<div class="bot"><div><h3 id="dt"></h3><p id="dc"></p></div><div style="flex:none"><button id="dp" aria-label="Previous design">←</button> <button id="dq" aria-label="Next design">→</button></div></div>
+</dialog>
+
+<script>
+{
+const A='Announcement',R='Recruitment',M='Reminder',P='Promotion',O='Special occasion',T='Table stand';
+const D='DSC',I='International Students Club',U='Unilearn',Y='Youth Know-versity';
+// title, type, client, image names (more than one = a set)
+const W=[
+['Tomy Braces pay day',P,D,['tomy']],['Study in Europe, chapter 3',M,U,['europe3']],['Trick or Tip?',P,D,['ghost']],['Convo Week 62',M,U,['convo62']],
+['MFU Campus Discovery Walk Rally',R,I,['walkrally']],['ACARD 2026',A,D,['acard']],['Drink menu',T,D,['menu']],['Medical Dreams in EU-Motion',A,Y,['medical']],
+['Oligio and Ultraformer duo',P,D,['duo1','duo2','duo3','duo4']],['Smile Without Limits',P,D,['smile1','smile2','smile3','smile4']],
+['Ultraformer MPT by age',P,D,['ultra1','ultra2','ultra3','ultra4']],['Treatment gift campaign',P,D,['gift1','gift2','gift3','gift4']],
+['DSC Duo apples',P,D,['duoapple']],['Dental veneers',P,D,['veneer']],['Festival of lights',P,D,['thadingyut']],
+['Pre-arrival session',A,I,['prearrival']],['Study in Europe, chapter 2',A,U,['europe2']],['GED batch 4',A,U,['ged']],
+['Between the Lines reading camp',A,Y,['lines']],['5 skills of reading',A,Y,['skills5']],
+['Futsal semifinal',A,I,['semifinal']],['Badminton final result',A,I,['badminton']],['Esports grand final',A,I,['esportsfinal']],['Esports group results',A,I,['esportsgroups']],
+['IMAAC 2026',A,D,['imaac']],['Trip to Japan',A,D,['japan']],
+['International Cultural Day staff',R,I,['cultural']],['Volunteer recruitment',R,U,['volunteer']],['Campus tour staff',R,I,['campustour']],['Karen wrist-tying ceremony',R,I,['karen']],['Photographers wanted',R,I,['photographers']],
+['Between the Lines reminder',M,Y,['linesrem']],['Convo Club week 69',M,U,['convo69']],
+['Martyrs’ Day',O,D,['martyrs']],['Women’s Day',O,D,['women']],['Religious season greeting',O,D,['fasting']],
+['Membership cards',T,D,['cards1','cards2']]];
+
+// title, small line, points, client to filter by
+const J=[
+['DSC, Dermatology & Aesthetic Clinic','Graphic Designer, July 2026 to present',['Promotional content and marketing materials for clinic services, campaigns and special offers','Coupons and vouchers for customer promotions','Flyers, standees and in-clinic displays'],D],
+['Unilearn','Graphic Designer, June 2026 to present',['Promotional designs for Convo Week and student activities','Class preparation materials','Reminders for webinars, events and announcements'],U],
+['International Students Club, MFU','Graphic Designer, February 2026 to present',['Graphics for student events, activities and announcements','Designs made with event teams to fit each event','Consistent quality and branding across club materials'],I],
+['Thu Ngl Chin Sine','Founder & Social Media Manager, February 2026 to present',['Plan and publish Facebook posts about products, special offers and announcements','Write captions that explain what’s available and what each offer includes','Design social media graphics that make offers easy to scan','Answer customer questions through Facebook messages and comments']],
+['Youth Know-versity','Graphic Designer, February to July 2026',['Social media content for educational events and online campaigns','Design projects managed from planning to final delivery'],Y],
+['Rong-Xing, MFU','Graphic Designer, February to July 2026',['More than 20 social media graphics and logos','Menu cards and in-store promotional materials']]];
+const C=[
+['Medical Dreams in Europe','Youth Know-versity, 2026',['Organized a two-day panel for students interested in studying medicine in Europe','Planned the sessions, coordinated speakers and managed the Q&A','Promoted the event and reached 30+ participants'],Y],
+['Unity Through Sports','International Students Club, 2026',['Led the graphic design team preparing the event visuals','Coordinated responsibilities, progress and design deadlines'],I],
+['SABAIVIO','University team project',['A digital healthcare platform concept with online consultation, lab booking, e-prescriptions and medication delivery','Explored customer needs, business strategy and partnerships, then presented the concept with the team']]];
+const V=[
+['Yangon Institute for University Studies','Student Event Organizer Team, 2023 to 2024',['Helped organize school events and student activities','Coordinated resources and timelines through event day']],
+['First Focus Academy','Student Event Organizer Team, 2022 to 2023',['Set up the student event team and coordinated responsibilities','Planned and managed school events, from logistics to teamwork']]];
+const S=[
+['Design','What I make',['Graphic design','Print design','Branding','Social media design','Marketing design']],
+['Working with people','How I work',['Visual communication','Creative thinking','Teamwork and collaboration','Problem solving','Adaptability']],
+['Languages','Four languages',['Burmese, native','English, fluent','Thai, basic','Chinese, basic']],
+['Interests','Outside client work',['Reading and continuous learning','Digital business','Creative tech','Marketing and design']]];
+const E=[
+['Mae Fah Luang University','2024 to present',['Bachelor of Digital Technology for Business Innovation']],
+['Yangon Institute for University Studies','2022 to 2023',['GED']]];
+const $=i=>document.getElementById(i);
+const rows=(id,a,open)=>$(id).innerHTML=a.map((r,i)=>`<details${open&&!i?' open':''}><summary><div><h3>${r[0]}</h3><small>${r[1]}</small></div></summary><div class="body"><ul>${r[2].map(x=>`<li>${x}</li>`).join('')}</ul>${r[3]?`<button class="btn" data-client="${r[3]}">See the designs</button>`:''}</div></details>`).join('');
+rows('jobs',J,1);rows('cases',C);rows('vol',V);rows('skl',S,1);rows('edu',E,1);
+const tile=w=>`<button class="tile" data-i="${W.indexOf(w)}"><span><img src="img/${w[3][0]}.jpg" alt="" loading="lazy">${w[3].length>1?`<i>${w[3].length} images</i>`:''}</span><b>${w[0]}</b><small>${w[2]}</small></button>`;
+let type='All',client='All',list=W,at=0;
+$('pick').innerHTML=W.slice(0,8).map(tile).join('');
+$('client').innerHTML=['All',D,I,U,Y].map(c=>`<option>${c}</option>`).join('');
+const draw=()=>{
+ $('chips').innerHTML=['All',A,P,R,M,O,T].map(t=>`<button aria-pressed="${t===type}" data-t="${t}">${t}</button>`).join('');
+ list=W.filter(w=>(type==='All'||w[1]===type)&&(client==='All'||w[2]===client));
+ $('client').value=client;$('count').textContent=list.length+(list.length===1?' piece':' pieces');
+ $('grid').innerHTML=list.map(tile).join('')||'<p style="grid-column:1/-1">No pieces of this type for this client yet. Pick another type or client.</p>';
+};
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;const x=$('chips').scrollLeft;type=b.dataset.t;draw();$('chips').scrollLeft=x;$('chips').querySelector('[aria-pressed=true]').focus({preventScroll:true})};
+$('client').onchange=e=>{client=e.target.value;draw()};
+document.querySelector('main').addEventListener('click',e=>{const b=e.target.closest('[data-client]');if(b){client=b.dataset.client;type='All';draw();if(location.hash==='#projects')scrollTo(0,0);else location.hash='projects'}});
+let set=W;
+const show=()=>{const w=set[at];$('dt').textContent=w[0];$('dc').textContent=w[1]+' for '+w[2]+(w[3].length>1?', swipe for all '+w[3].length:'');$('dn').textContent=(at+1)+' of '+set.length;
+ $('ds').innerHTML=w[3].map((n,i)=>`<img src="img/${n}.jpg" alt="${w[0]}${w[3].length>1?', image '+(i+1):''}">`).join('');$('ds').scrollLeft=0};
+const step=d=>{at=(at+d+set.length)%set.length;show()};
+document.addEventListener('click',e=>{const t=e.target.closest('.tile');if(!t)return;set=t.closest('#pick')?W.slice(0,8):list;at=set.indexOf(W[+t.dataset.i]);show();$('dlg').showModal()});
+$('dx').onclick=()=>$('dlg').close();$('dp').onclick=()=>step(-1);$('dq').onclick=()=>step(1);
+$('dlg').onkeydown=e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}};
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{const o=b.textContent;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch{b.textContent='Press and hold to copy'}setTimeout(()=>b.textContent=o,1600)});
+const go=()=>{const h=location.hash.slice(1),v=h==='work'?'projects':['projects','experience','skills','contact'].includes(h)?h:'about';if($('dlg').open)$('dlg').close();
+ document.querySelectorAll('[data-view]').forEach(s=>s.hidden=s.dataset.view!==v);
+ document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)};
+addEventListener('hashchange',go);draw();go();
+
+}
+</script>
+</body>
+</html>
